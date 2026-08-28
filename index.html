@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verdeo Kitchen & Bar | Premium Dining & Delivery</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-leaf logo-icon"></i>
+                <div class="logo-text">
+                    <h1>Verdeo</h1>
+                    <span>KITCHEN & BAR</span>
+                </div>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#">About Us</a>
+                <a href="#menu">Menu</a>
+                <a href="#">Gallery</a>
+                <a href="#reservations">Reservations</a>
+                <a href="#">Blog</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="btn-outline-light nav-btn" onclick="openCart()">
+                    Ver Carrinho <span id="cart-badge" class="badge hidden">0</span>
+                </button>
+                <button class="btn-primary-lime nav-btn d-none-mobile">
+                    Book a Table <i class="fa-regular fa-calendar"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Good Food, Great Mood</span>
+                <h2 class="hero-title">Experience Food <br>That Feels Like <span class="highlight">Home</span></h2>
+                <p class="hero-desc">From fresh ingredients to unforgettable flavors, we serve meals that warm your heart and satisfy your soul.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn-primary-lime btn-pill">Explore Our Menu <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#" class="btn-outline-light btn-pill"><i class="fa-solid fa-play"></i> Our Story</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80" alt="Delicious grilled salmon plate">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Badges Row -->
+    <section class="features">
+        <div class="container">
+            <div class="features-wrapper">
+                <div class="feature-card">
+                    <div class="icon-circle"><i class="fa-solid fa-leaf"></i></div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Sourced daily from local farms</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-circle"><i class="fa-solid fa-utensils"></i></div>
+                    <h3>Expert Chefs</h3>
+                    <p>Passionate chefs crafting magic</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-circle"><i class="fa-solid fa-bell-concierge"></i></div>
+                    <h3>Cozy Ambience</h3>
+                    <p>A perfect place to relax & enjoy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-circle"><i class="fa-solid fa-users"></i></div>
+                    <h3>Great for Groups</h3>
+                    <p>Perfect for family and friends</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-circle"><i class="fa-solid fa-heart"></i></div>
+                    <h3>Happy Customers</h3>
+                    <p>Your satisfaction is our priority</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Catalog -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">— OUR MENU —</span>
+                <h2 class="section-title">Chef's Favorites</h2>
+                <i class="fa-solid fa-leaf leaf-divider"></i>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Item 1 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80" alt="Creamy Alfredo Pasta">
+                        <button class="fav-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3>Creamy Alfredo Pasta</h3>
+                        <p>Creamy white sauce with mushrooms & parmesan.</p>
+                        <div class="card-footer">
+                            <span class="price">$13.99</span>
+                            <button class="btn-add" onclick="addToCart('m1', 'Creamy Alfredo Pasta', 13.99)">Adicionar <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1598514982205-f36b96d1e8d4?auto=format&fit=crop&w=600&q=80" alt="Herb Grilled Chicken">
+                        <button class="fav-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3>Herb Grilled Chicken</h3>
+                        <p>Served with garlic mash & seasonal vegetables.</p>
+                        <div class="card-footer">
+                            <span class="price">$15.99</span>
+                            <button class="btn-add" onclick="addToCart('m2', 'Herb Grilled Chicken', 15.99)">Adicionar <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Margherita Pizza">
+                        <button class="fav-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3>Margherita Pizza</h3>
+                        <p>Fresh mozzarella, tomato sauce & basil.</p>
+                        <div class="card-footer">
+                            <span class="price">$12.99</span>
+                            <button class="btn-add" onclick="addToCart('m3', 'Margherita Pizza', 12.99)">Adicionar <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 4 -->
+                <div class="menu-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80" alt="Chocolate Brownie">
+                        <button class="fav-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="card-content">
+                        <h3>Chocolate Brownie</h3>
+                        <p>Warm brownie with vanilla ice cream & chocolate sauce.</p>
+                        <div class="card-footer">
+                            <span class="price">$7.99</span>
+                            <button class="btn-add" onclick="addToCart('m4', 'Chocolate Brownie', 7.99)">Adicionar <i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-cta">
+                <button class="btn-dark-pill">View Full Menu <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Reservation Banner -->
+    <section id="reservations" class="reservation-banner">
+        <div class="container">
+            <div class="res-container">
+                <div class="res-image">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80" alt="Atmospheric dining table">
+                </div>
+                <div class="res-content">
+                    <span class="res-subtitle">RESERVE YOUR TABLE</span>
+                    <h2 class="res-title">Good Food Deserves a Great Table</h2>
+                    <p class="res-desc">Book your table now and enjoy a memorable dining experience with us.</p>
+                    
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-circle-check"></i> Easy Booking</li>
+                        <li><i class="fa-solid fa-circle-check"></i> No Hidden Charges</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Best Price Guarantee</li>
+                    </ul>
+                    
+                    <button class="btn-primary-lime res-btn">Book a Table <i class="fa-regular fa-calendar"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metrics & Trust Stats Strip -->
+    <section class="stats-strip">
+        <div class="container">
+            <div class="stats-wrapper">
+                <div class="stat-item">
+                    <i class="fa-solid fa-hat-cowboy icon-outline"></i> <!-- Fallback icon -->
+                    <div class="stat-text">
+                        <h4>12+</h4>
+                        <p>Years of Experience</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-user-group icon-outline"></i>
+                    <div class="stat-text">
+                        <h4>25K+</h4>
+                        <p>Happy Customers</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-clipboard-list icon-outline"></i>
+                    <div class="stat-text">
+                        <h4>150+</h4>
+                        <p>Delicious Dishes</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-solid fa-location-dot icon-outline"></i>
+                    <div class="stat-text">
+                        <h4>5</h4>
+                        <p>Locations</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fa-regular fa-star icon-outline"></i>
+                    <div class="stat-text">
+                        <h4>4.8</h4>
+                        <p>Average Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comprehensive Site Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1 -->
+                <div class="footer-col brand-col">
+                    <div class="logo footer-logo">
+                        <i class="fa-solid fa-leaf logo-icon"></i>
+                        <div class="logo-text">
+                            <h2>Verdeo</h2>
+                            <span>KITCHEN & BAR</span>
+                        </div>
+                    </div>
+                    <p class="footer-bio">Good food brings people together. We bring you an experience you'll always remember.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Col 2 -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#reservations">Reservations</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3 -->
+                <div class="footer-col">
+                    <h3>Opening Hours</h3>
+                    <ul class="footer-hours">
+                        <li><i class="fa-regular fa-clock"></i> Mon - Thu &nbsp; 11:00 AM - 10:00 PM</li>
+                        <li><i class="fa-regular fa-clock"></i> Fri - Sat &nbsp;&nbsp;&nbsp; 11:00 AM - 11:30 PM</li>
+                        <li><i class="fa-regular fa-clock"></i> Sunday &nbsp;&nbsp;&nbsp;&nbsp; 11:00 AM - 09:30 PM</li>
+                    </ul>
+                    <p class="highlight-text mt-3">We are open all days</p>
+                </div>
+                
+                <!-- Col 4 -->
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fa-regular fa-envelope"></i> hello@verdeokitchen.com</li>
+                        <li><i class="fa-solid fa-location-dot"></i> 789 Greenway Street, <br> New York, NY 10001</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Verdeo Kitchen & Bar. Todos os direitos reservados.</p>
+                <p>Desenvolvido por Andrews Morais</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Bar -->
+    <div id="floating-cart" class="floating-cart hidden">
+        <div class="fc-info">
+            <span id="fc-count" class="fc-count">0 itens</span>
+            <span id="fc-total" class="fc-total">R$ 0,00</span>
+        </div>
+        <button class="btn-primary-lime btn-sm" onclick="openCart()">Ver Carrinho <i class="fa-solid fa-basket-shopping"></i></button>
+    </div>
+
+    <!-- Cart Sidebar / Modal -->
+    <div id="cart-modal" class="cart-modal hidden">
+        <div class="cart-modal-overlay" onclick="closeCart()"></div>
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>Seu Pedido</h2>
+                <button class="close-btn" onclick="closeCart()" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="cart-body">
+                <div class="cart-items" id="cart-items-container">
+                    <!-- Dynamic cart items go here -->
+                </div>
+                
+                <div class="cart-form">
+                    <h3 class="form-title">Detalhes do Pedido</h3>
+                    <textarea id="cart-obs" rows="2" placeholder="Observações especiais (ex: Sem cebola, ponto da carne, etc)"></textarea>
+                    
+                    <input type="text" id="cart-name" placeholder="Seu Nome Completo" required>
+                    
+                    <div class="order-type">
+                        <label class="radio-label">
+                            <input type="radio" name="orderType" value="mesa" checked onchange="toggleAddressField()"> 
+                            <span class="radio-custom"></span> Mesa no Local
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="orderType" value="entrega" onchange="toggleAddressField()"> 
+                            <span class="radio-custom"></span> Delivery
+                        </label>
+                    </div>
+                    
+                    <input type="text" id="cart-location" placeholder="Número da Mesa" required>
+                </div>
+            </div>
+            
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-modal-total">R$ 0,00</span>
+                </div>
+                <button class="btn-primary-lime w-100 btn-checkout" onclick="checkout()">
+                    Finalizar Pedido <i class="fa-brands fa-whatsapp"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
